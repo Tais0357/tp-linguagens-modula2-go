@@ -65,7 +65,7 @@ go run go/<pasta>/<arquivo>.go
 ### Bloco 2 — Dados e Memória
 * [x] [7. Tipos primitivos](comparacoes/07-tipos-primitivos.md)
 * [x] [8. Representação dos tipos](comparacoes/08-representacao-tipos.md)
-* [ ] 9. Tipos compostos
+* [x] [9. Tipos compostos](comparacoes/09-tipos-compostos.md)
 * [ ] 10. Strings
 * [ ] 11. Ponteiros e referências
 * [ ] 12. Variáveis e constantes
