@@ -10,6 +10,7 @@ Trabalho Prático desenvolvido para a disciplina **Linguagens de Programação**
   - Tatiana Geralda da Silva Ribeiro
   - Fabrício Henrique Viana Albino
   - Rafael Resende Soares
+  - Geovana Beatriz de Oliveira
 - **Linguagem Histórica:** Modula-2
 - **Linguagem Contemporânea:** Go
 
