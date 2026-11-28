@@ -47,3 +47,7 @@
 * WIRTH, Niklaus. *Programming in Modula-2*. 4. ed. Berlin: Springer-Verlag, 1988. (Capítulo sobre estruturas dinâmicas de dados, ponteiros e Storage).
 * THE GO PROGRAMMING LANGUAGE. *The Go Programming Language Specification — Pointer types*. Disponível em: https://go.dev/ref/spec#Pointer_types.
 * THE GO PROGRAMMING LANGUAGE. *Frequently Asked Questions (FAQ) — Why is there no pointer arithmetic?*. Disponível em: https://go.dev/doc/faq#no_pointer_arithmetic.
+
+## Tópico 12 — Variáveis e Constantes
+* WIRTH, Niklaus. *Programming in Modula-2*. 4. ed. Berlin: Springer-Verlag, 1988. (Seções sobre declarações de constantes e variáveis).
+* THE GO PROGRAMMING LANGUAGE. *The Go Programming Language Specification — Constants, Variables and The zero value*. Disponível em: https://go.dev/ref/spec.
