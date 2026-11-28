@@ -88,13 +88,13 @@ go run go/<pasta>/<arquivo>.go
 - [x] [13. Gerenciamento de memória](comparacoes/13-gerenciamento-memoria.md)
 
 ### Bloco 3 — Controle e Subprogramas
-- [ ] 14. Expressões
-- [ ] 15. Comandos
-- [ ] 16. Expressões x comandos
-- [ ] 17. Subprogramas
-- [ ] 18. Parâmetros
-- [ ] 19. Passagem de parâmetros
-- [ ] 20. Funções como valores
+- [x] [14. Expressões](comparacoes/14-expressoes.md)
+- [x] [15. Comandos](comparacoes/15-comandos.md)
+- [x] [16. Expressões x comandos](comparacoes/16-expressoes-comandos.md)
+- [x] [17. Subprogramas](comparacoes/17-subprogramas.md)
+- [x] [18. Parâmetros](comparacoes/18-parametros.md)
+- [x] [19. Passagem de parâmetros](comparacoes/19-passagem-parametros.md)
+- [x] [20. Funções como valores](comparacoes/20-funcoes-como-valores.md)
 
 ### Bloco 4 — Abstração e Modularização
 - [ ] 21. Abstração

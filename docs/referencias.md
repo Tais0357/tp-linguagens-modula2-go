@@ -55,3 +55,39 @@
 ## Tópico 13 — Gerenciamento de Memória
 * WIRTH, Niklaus. *Programming in Modula-2*. 4. ed. Berlin: Springer-Verlag, 1988. (Seções sobre alocação dinâmica e módulo Storage).
 * THE GO PROGRAMMING LANGUAGE. *A Guide to the Go Garbage Collector*. Disponível em: https://go.dev/doc/gc-guide.
+
+## Tópico 14 — Expressões
+* WIRTH, Niklaus. *Programming in Modula-2*. 4. ed. Berlin: Springer-Verlag, 1988. (Capítulos sobre expressões, precedência de operadores e conjuntos `BITSET`).
+* SEBESTA, Robert W. *Conceitos de Linguagens de Programação*. 11. ed. Porto Alegre: Bookman, 2018. (Capítulo sobre expressões e comandos de atribuição).
+* THE GO PROGRAMMING LANGUAGE. *The Go Programming Language Specification — Expressions and Operator precedence*. Disponível em: https://go.dev/ref/spec#Expressions e https://go.dev/ref/spec#Operator_precedence.
+
+## Tópico 15 — Comandos
+* WIRTH, Niklaus. *Programming in Modula-2*. 4. ed. Berlin: Springer-Verlag, 1988. (Seções sobre comandos `IF`, `CASE`, `WHILE`, `REPEAT`, `FOR` e `LOOP`).
+* THE GO PROGRAMMING LANGUAGE. *The Go Programming Language Specification — Statements*. Disponível em: https://go.dev/ref/spec#Statements.
+* THE GO PROGRAMMING LANGUAGE. *Effective Go — Control structures*. Disponível em: https://go.dev/doc/effective_go#control-structures.
+
+## Tópico 16 — Expressões × Comandos
+* WIRTH, Niklaus. *Programming in Modula-2*. 4. ed. Berlin: Springer-Verlag, 1988. (Seções sobre atribuições, expressões e procedimentos padrão `INC`/`DEC`).
+* THE GO PROGRAMMING LANGUAGE. *The Go Programming Language Specification — IncDec statements*. Disponível em: https://go.dev/ref/spec#IncDec_statements.
+* THE GO PROGRAMMING LANGUAGE. *Frequently Asked Questions (FAQ) — Why does Go not have the `?:` operator? / Why are `++` and `--` statements?*. Disponível em: https://go.dev/doc/faq#does_go_have_a_ternary_form e https://go.dev/doc/faq#inc_dec.
+
+## Tópico 17 — Subprogramas
+* WIRTH, Niklaus. *Programming in Modula-2*. 4. ed. Berlin: Springer-Verlag, 1988. (Capítulo sobre procedimentos, procedimentos-função e procedimentos aninhados).
+* THE GO PROGRAMMING LANGUAGE. *The Go Programming Language Specification — Function declarations*. Disponível em: https://go.dev/ref/spec#Function_declarations.
+* THE GO PROGRAMMING LANGUAGE. *Effective Go — Functions and Defer*. Disponível em: https://go.dev/doc/effective_go#functions.
+
+## Tópico 18 — Parâmetros
+* WIRTH, Niklaus. *Programming in Modula-2*. 4. ed. Berlin: Springer-Verlag, 1988. (Seções sobre parâmetros formais, reais e *open array parameters*).
+* SEBESTA, Robert W. *Conceitos de Linguagens de Programação*. 11. ed. Porto Alegre: Bookman, 2018. (Capítulo sobre subprogramas: correspondência posicional/nomeada e valores padrão).
+* THE GO PROGRAMMING LANGUAGE. *The Go Programming Language Specification — Passing arguments to `...` parameters*. Disponível em: https://go.dev/ref/spec#Passing_arguments_to_..._parameters.
+
+## Tópico 19 — Passagem de Parâmetros
+* WIRTH, Niklaus. *Programming in Modula-2*. 4. ed. Berlin: Springer-Verlag, 1988. (Seções sobre parâmetros por valor e parâmetros `VAR`).
+* SEBESTA, Robert W. *Conceitos de Linguagens de Programação*. 11. ed. Porto Alegre: Bookman, 2018. (Métodos de implementação de passagem de parâmetros).
+* THE GO PROGRAMMING LANGUAGE. *Frequently Asked Questions (FAQ) — When are function parameters passed by value?*. Disponível em: https://go.dev/doc/faq#pass_by_value.
+* THE GO PROGRAMMING LANGUAGE. *The Go Programming Language Specification — Calls*. Disponível em: https://go.dev/ref/spec#Calls.
+
+## Tópico 20 — Funções como Valores
+* WIRTH, Niklaus. *Programming in Modula-2*. 4. ed. Berlin: Springer-Verlag, 1988. (Capítulo sobre tipos `PROCEDURE`).
+* ISO/IEC 10514-1:1996. *Information technology — Programming languages — Part 1: Modula-2, Base Language* (Seção sobre *Procedure types*).
+* THE GO PROGRAMMING LANGUAGE. *The Go Programming Language Specification — Function literals*. Disponível em: https://go.dev/ref/spec#Function_literals.
