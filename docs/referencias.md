@@ -38,3 +38,7 @@
 ## Tópico 9 — Tipos Compostos
 * WIRTH, Niklaus. *Programming in Modula-2*. 4. ed. Berlin: Springer-Verlag, 1988. (Capítulos sobre ARRAY, RECORD, variant records e SET).
 * THE GO PROGRAMMING LANGUAGE. *The Go Programming Language Specification — Struct, Array, Slice and Map types*. Disponível em: https://go.dev/ref/spec#Types.
+
+## Tópico 10 — Strings
+* WIRTH, Niklaus. *Programming in Modula-2*. 4. ed. Berlin: Springer-Verlag, 1988. (Seções sobre arrays de caracteres e módulo Strings).
+* THE GO PROGRAMMING LANGUAGE. *Strings, bytes, runes and characters in Go*. Disponível em: https://go.dev/blog/strings.
