@@ -67,7 +67,7 @@ go run go/<pasta>/<arquivo>.go
 * [x] [8. Representação dos tipos](comparacoes/08-representacao-tipos.md)
 * [x] [9. Tipos compostos](comparacoes/09-tipos-compostos.md)
 * [x] [10. Strings](comparacoes/10-strings.md)
-* [ ] 11. Ponteiros e referências
+* [x] [11. Ponteiros e referências](comparacoes/11-ponteiros-referencias.md)
 * [ ] 12. Variáveis e constantes
 * [ ] 13. Gerenciamento de memória
 
