@@ -68,7 +68,7 @@ go run go/<pasta>/<arquivo>.go
 * [x] [9. Tipos compostos](comparacoes/09-tipos-compostos.md)
 * [x] [10. Strings](comparacoes/10-strings.md)
 * [x] [11. Ponteiros e referências](comparacoes/11-ponteiros-referencias.md)
-* [ ] 12. Variáveis e constantes
+* [x] [12. Variáveis e constantes](comparacoes/12-variaveis-constantes.md)
 * [ ] 13. Gerenciamento de memória
 
 ### Bloco 3 — Controle e Subprogramas
