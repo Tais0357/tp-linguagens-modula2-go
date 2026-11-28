@@ -42,3 +42,8 @@
 ## Tópico 10 — Strings
 * WIRTH, Niklaus. *Programming in Modula-2*. 4. ed. Berlin: Springer-Verlag, 1988. (Seções sobre arrays de caracteres e módulo Strings).
 * THE GO PROGRAMMING LANGUAGE. *Strings, bytes, runes and characters in Go*. Disponível em: https://go.dev/blog/strings.
+
+## Tópico 11 — Ponteiros e Referências
+* WIRTH, Niklaus. *Programming in Modula-2*. 4. ed. Berlin: Springer-Verlag, 1988. (Capítulo sobre estruturas dinâmicas de dados, ponteiros e Storage).
+* THE GO PROGRAMMING LANGUAGE. *The Go Programming Language Specification — Pointer types*. Disponível em: https://go.dev/ref/spec#Pointer_types.
+* THE GO PROGRAMMING LANGUAGE. *Frequently Asked Questions (FAQ) — Why is there no pointer arithmetic?*. Disponível em: https://go.dev/doc/faq#no_pointer_arithmetic.
