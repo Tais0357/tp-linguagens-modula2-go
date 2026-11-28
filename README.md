@@ -69,7 +69,7 @@ go run go/<pasta>/<arquivo>.go
 * [x] [10. Strings](comparacoes/10-strings.md)
 * [x] [11. Ponteiros e referências](comparacoes/11-ponteiros-referencias.md)
 * [x] [12. Variáveis e constantes](comparacoes/12-variaveis-constantes.md)
-* [ ] 13. Gerenciamento de memória
+* [x] [13. Gerenciamento de memória](comparacoes/13-gerenciamento-memoria.md)
 
 ### Bloco 3 — Controle e Subprogramas
 * [ ] 14. Expressões
