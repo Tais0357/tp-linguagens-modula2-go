@@ -91,3 +91,9 @@
 * WIRTH, Niklaus. *Programming in Modula-2*. 4. ed. Berlin: Springer-Verlag, 1988. (Capítulo sobre tipos `PROCEDURE`).
 * ISO/IEC 10514-1:1996. *Information technology — Programming languages — Part 1: Modula-2, Base Language* (Seção sobre *Procedure types*).
 * THE GO PROGRAMMING LANGUAGE. *The Go Programming Language Specification — Function literals*. Disponível em: https://go.dev/ref/spec#Function_literals.
+
+## Experimento 1 — Custo de Abstração, Escape Analysis e Gerenciamento de Memória
+* GNU PROJECT. *GNU Modula-2 (GM2) — Compiler Options and Base Libraries (`Storage`)*. Disponível em: https://gcc.gnu.org/onlinedocs/gm2/.
+* THE GO PROGRAMMING LANGUAGE. *A Guide to the Go Garbage Collector*. Disponível em: https://go.dev/doc/gc-guide.
+* THE GO PROGRAMMING LANGUAGE. *Package `runtime` — `MemStats`*. Disponível em: https://pkg.go.dev/runtime#MemStats.
+* THE GO PROGRAMMING LANGUAGE. *Command `compile` — Compiler Directives and Diagnostics (`-m`)*. Disponível em: https://pkg.go.dev/cmd/compile.

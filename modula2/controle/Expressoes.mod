@@ -26,7 +26,7 @@ BEGIN
     WriteString("Curto-circuito e precedencia validos"); WriteLn;
   END;
 
-  (* 3. Expressoes de conjunto (BITSET): uniao (+) e intersecao (*) *)
+  (* 3. Expressoes de conjunto (BITSET): uniao '+' e intersecao '*' *)
   s1 := {1, 2};
   s2 := {2, 3};
   uniao := s1 + s2;
