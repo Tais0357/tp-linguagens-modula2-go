@@ -92,6 +92,27 @@
 * ISO/IEC 10514-1:1996. *Information technology — Programming languages — Part 1: Modula-2, Base Language* (Seção sobre *Procedure types*).
 * THE GO PROGRAMMING LANGUAGE. *The Go Programming Language Specification — Function literals*. Disponível em: https://go.dev/ref/spec#Function_literals.
 
+## Tópico 21 - Abstração
+* GNU Compiler Collection. *The GNU Modula-2 Compiler*, gramática de registros, procedimentos e módulos. [EBNF](https://gcc.gnu.org/onlinedocs/gcc-14.2.0/gm2/EBNF.html)
+* The Go Authors. *The Go Programming Language Specification*. [Struct types](https://go.dev/ref/spec#Struct_types), [Method declarations](https://go.dev/ref/spec#Method_declarations) e [Exported identifiers](https://go.dev/ref/spec#Exported_identifiers).
+
+## Tópico 22 - TAD (Pilhas)
+* GNU Compiler Collection. *The GNU Modula-2 Compiler*. [Gramática de módulos, exportações e parâmetros](https://gcc.gnu.org/onlinedocs/gcc-14.2.0/gm2/EBNF.html).
+* The Go Authors. *The Go Programming Language Specification*. [Literais de função](https://go.dev/ref/spec#Function_literals) e [tipos de função](https://go.dev/ref/spec#Function_types).
+
+## Tópico 23 - Encapsulamento
+* GNU Compiler Collection. *The GNU Modula-2 Compiler*. [Gramática de módulos e exportações](https://gcc.gnu.org/onlinedocs/gcc-14.2.0/gm2/EBNF.html).
+* The Go Authors. *The Go Programming Language Specification*. [Declarações e escopo](https://go.dev/ref/spec#Declarations_and_scope), [identificadores exportados](https://go.dev/ref/spec#Exported_identifiers) e [literais de função](https://go.dev/ref/spec#Function_literals).
+
+## Tópicos 24 - Modularização
+* GNU Compiler Collection. *The GNU Modula-2 Compiler*. [Gramática de módulos e importações](https://gcc.gnu.org/onlinedocs/gcc-14.2.0/gm2/EBNF.html) e [MathLib0](https://gcc.gnu.org/onlinedocs/gcc-14.2.0/gm2/gm2-libs_002fMathLib0.html).
+* The Go Authors. *The Go Programming Language Specification*. [Import declarations](https://go.dev/ref/spec#Import_declarations) e [Packages](https://go.dev/ref/spec#Packages).
+* The Go Authors. [Go Modules Reference](https://go.dev/ref/mod) e [documentação de math.Sqrt](https://pkg.go.dev/math#Sqrt).
+
+## Tópicos 25 - Compilação Separada
+* GNU Compiler Collection. *The GNU Modula-2 Compiler*. [Linking](https://gcc.gnu.org/onlinedocs/gcc-13.3.0/gm2/Linking.html).
+* The Go Authors. [Command compile](https://go.dev/cmd/compile/) e [go build](https://pkg.go.dev/cmd/go#hdr-Compile_packages_and_dependencies).
+
 ## Experimento 1 — Custo de Abstração, Escape Analysis e Gerenciamento de Memória
 * GNU PROJECT. *GNU Modula-2 (GM2) — Compiler Options and Base Libraries (`Storage`)*. Disponível em: https://gcc.gnu.org/onlinedocs/gm2/.
 * THE GO PROGRAMMING LANGUAGE. *A Guide to the Go Garbage Collector*. Disponível em: https://go.dev/doc/gc-guide.
