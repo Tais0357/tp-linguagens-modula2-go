@@ -138,11 +138,11 @@ go run go/<pasta>/<arquivo>.go
 
 ### Bloco 4 — Abstração e Modularização
 
-- [x] 21. Abstração
-- [x] 22. TADs (Tipos Abstratos de Dados)
-- [x] 23. Encapsulamento
-- [x] 24. Modularização
-- [x] 25. Compilação separada
+- [x] [21. Abstração](comparacoes/21-abstracao.md)
+- [x] [22. TADs (Tipos Abstratos de Dados)](comparacoes/22-tads.md)
+- [x] [23. Encapsulamento](comparacoes/23-encapsulamento.md)
+- [x] [24. Modularização](comparacoes/24-modularizacao.md)
+- [x] [25. Compilação separada](comparacoes/25-compilacao-separada.md)
 
 ### Bloco 5 — Recursos Avançados e Erros
 
