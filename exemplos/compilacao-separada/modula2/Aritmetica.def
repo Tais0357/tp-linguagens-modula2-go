@@ -1,0 +1,5 @@
+DEFINITION MODULE Aritmetica;
+
+PROCEDURE Dobro(valor: INTEGER): INTEGER;
+
+END Aritmetica.
