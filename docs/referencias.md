@@ -118,3 +118,36 @@
 * THE GO PROGRAMMING LANGUAGE. *A Guide to the Go Garbage Collector*. Disponível em: https://go.dev/doc/gc-guide.
 * THE GO PROGRAMMING LANGUAGE. *Package `runtime` — `MemStats`*. Disponível em: https://pkg.go.dev/runtime#MemStats.
 * THE GO PROGRAMMING LANGUAGE. *Command `compile` — Compiler Directives and Diagnostics (`-m`)*. Disponível em: https://pkg.go.dev/cmd/compile.
+
+## Tópico 26 — Polimorfismo
+
+* GNU PROJECT. *GNU Modula-2 13.4 — EBNF*, especialmente tipos `PROCEDURE` e declarações. (https://gcc.gnu.org/onlinedocs/gcc-13.4.0/gm2/EBNF.html).
+* THE GO PROGRAMMING LANGUAGE. *Specification — Interface types and Method sets*. (https://go.dev/ref/spec#Interface_types) e (https://go.dev/ref/spec#Method_sets).
+* THE GO PROGRAMMING LANGUAGE. *FAQ — Type system and interface satisfaction*. (https://go.dev/doc/faq#implements_interface).
+
+## Tópico 27 — Programação genérica
+
+* ISO. *ISO/IEC 10514-2:1998 — Information technology — Programming languages — Part 2: Generics Modula-2*. Resumo público, em especial a relação com a linguagem base e o caráter opcional da extensão.(https://www.iso.org/standard/20792.html).
+* GRIESEMER, Robert; TAYLOR, Ian Lance. *An Introduction to Generics*. The Go Blog, 22 mar. 2022. (https://go.dev/blog/intro-generics)
+* THE GO PROGRAMMING LANGUAGE. *Specification — Type parameter declarations and Instantiations*. (https://go.dev/ref/spec#Type_parameter_declarations) e (https://go.dev/ref/spec#Instantiations).
+* GNU PROJECT. *GNU Modula-2 13.4 — EBNF*, tipos e parâmetros formais. (https://gcc.gnu.org/onlinedocs/gcc-13.4.0/gm2/EBNF.html).
+
+## Tópico 28 — Sobrecarga
+
+* THE GO PROGRAMMING LANGUAGE. *FAQ — Why does Go not support overloading of methods and operators?* (https://go.dev/doc/faq#overloading).
+* THE GO PROGRAMMING LANGUAGE. *Specification — Declarations and scope, Method declarations, Operators*. (https://go.dev/ref/spec#Declarations_and_scope), (https://go.dev/ref/spec#Method_declarations) e (https://go.dev/ref/spec#Operators).
+* GNU PROJECT. *GNU Modula-2 13.4 — EBNF; Standard procedures*. (https://gcc.gnu.org/onlinedocs/gcc-13.4.0/gm2/EBNF.html) e (https://gcc.gnu.org/onlinedocs/gcc-13.4.0/gm2/Standard-procedures.html).
+
+## Tópico 29 — Tratamento de exceções e erros
+
+* GNU PROJECT. *GNU Modula-2 13.4 — Supported dialects; Exception implementation*. (https://gcc.gnu.org/onlinedocs/gcc-13.4.0/gm2/Dialect.html) e (https://gcc.gnu.org/onlinedocs/gcc-13.4.0/gm2/Exceptions.html).
+* GNU PROJECT. *GNU Modula-2 — Exception handling*. Exemplo identificado como dialeto ISO. (https://gcc.gnu.org/onlinedocs/gm2/Exception-handling.html.)
+* GNU PROJECT. *GNU Modula-2 13.5 — gm2-libs-iso/EXCEPTIONS*. (https://gcc.gnu.org/onlinedocs/gcc-13.5.0/gm2/gm2-libs-iso_002fEXCEPTIONS.html).
+* GERRAND, Andrew. *Defer, Panic, and Recover*. The Go Blog, 4 ago. 2010. (https://go.dev/blog/defer-panic-and-recover).
+* THE GO PROGRAMMING LANGUAGE. *Specification — Handling panics and Defer statements*. (https://go.dev/ref/spec#Handling_panics) e (https://go.dev/ref/spec#Defer_statements).
+* THE GO PROGRAMMING LANGUAGE. *FAQ — Why does Go not have exceptions?* (https://go.dev/doc/faq#exceptions).
+* THE GO PROGRAMMING LANGUAGE. *Standard library, Go 1.22.2 — package errors; fmt.Errorf*. (https://pkg.go.dev/errors@go1.22.2) e (https://pkg.go.dev/fmt@go1.22.2#Errorf).
+
+## Experimento 2 — Recursos avançados e erros
+
+Utiliza as fontes dos tópicos 26 a 29. Versões e comandos estão em [02-recursos-avancados-erros.md](../comparacoes/experimentos/02-recursos-avancados-erros.md).

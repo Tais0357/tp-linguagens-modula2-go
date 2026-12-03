@@ -1,0 +1,6 @@
+MODULE TipoIncompativel;
+PROCEDURE Receber(VAR n: INTEGER);
+BEGIN n := n + 1; END Receber;
+VAR c: CHAR;
+BEGIN c := 'A'; Receber(c);
+END TipoIncompativel.

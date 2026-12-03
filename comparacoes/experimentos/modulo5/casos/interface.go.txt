@@ -1,0 +1,5 @@
+package main
+
+type Figura interface { Area() int }
+func mostrar(f Figura) int { return f.Area() }
+func main() { _ = mostrar(struct{}{}) }

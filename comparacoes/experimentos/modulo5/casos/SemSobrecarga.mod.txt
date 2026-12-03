@@ -1,0 +1,7 @@
+MODULE SemSobrecarga;
+PROCEDURE Somar(a, b: INTEGER): INTEGER;
+BEGIN RETURN a + b; END Somar;
+PROCEDURE Somar(a, b: REAL): REAL;
+BEGIN RETURN a + b; END Somar;
+BEGIN
+END SemSobrecarga.

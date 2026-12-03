@@ -42,6 +42,7 @@ tp-linguagens-modula2-go/
 ├── docker-compose.yml     # Serviços para terminal, experimento e exemplos
 ├── scripts/               # Scripts automatizados de execução no container
 │   ├── run_experimento.sh # Executa e mede o Experimento 1
+│   ├── run_modulo5.sh     # Valida os exemplos e restrições do módulo 5
 │   └── run_exemplos.sh    # Compila e executa os exemplos de Go e Modula-2
 ├── docs/
 │   ├── referencias.md     # Referências bibliográficas e oficiais
@@ -146,14 +147,15 @@ go run go/<pasta>/<arquivo>.go
 
 ### Bloco 5 — Recursos Avançados e Erros
 
-- [ ] 26. Polimorfismo
-- [ ] 27. Programação genérica
-- [ ] 28. Sobrecarga
-- [ ] 29. Tratamento de exceções
+- [x] [26. Polimorfismo](comparacoes/26-polimorfismo.md)
+- [x] [27. Programação genérica](comparacoes/27-programacao-generica.md)
+- [x] [28. Sobrecarga](comparacoes/28-sobrecarga.md)
+- [x] [29. Tratamento de exceções e erros](comparacoes/29-tratamento-excecoes.md)
 
 ### Experimentos Comparativos
 
 - [x] [Experimento 1 — Custo de Abstração, Tamanho de Binário, _Escape Analysis_ e Gerenciamento de Memória](comparacoes/experimentos/01-custo-abstracao-memoria-runtime.md)
+- [x] [Experimento 2 — Polimorfismo, generics, sobrecarga e erros (módulo 5)](comparacoes/experimentos/02-recursos-avancados-erros.md)
 
 ---
 
@@ -181,4 +183,4 @@ A lista completa de especificações, livros e documentações oficiais utilizad
 
 ## 11. Uso de Inteligência Artificial
 
-Neste trabalho, foram utilizadas ferramentas de Inteligência Artificial generativa (como Gemini) para apoio na organização do repositório, estruturação inicial das comparações, revisão de escrita e elaboração preliminar de exemplos. Todas as afirmações técnicas e códigos foram revisados e verificados pelo grupo em fontes oficiais e documentações das linguagens.
+Neste trabalho, foram utilizadas ferramentas de Inteligência Artificial generativa (como Gemini e ChatGPT) para apoio na organização do repositório, estruturação inicial das comparações, revisão de escrita e elaboração preliminar de exemplos. Todas as afirmações técnicas e códigos foram revisados e verificados pelo grupo em fontes oficiais e documentações das linguagens.
