@@ -183,4 +183,4 @@ A lista completa de especificações, livros e documentações oficiais utilizad
 
 ## 11. Uso de Inteligência Artificial
 
-Neste trabalho, foram utilizadas ferramentas de Inteligência Artificial generativa (como Gemini e ChatGPT) para apoio na organização do repositório, estruturação inicial das comparações, revisão de escrita e elaboração preliminar de exemplos. Todas as afirmações técnicas e códigos foram revisados e verificados pelo grupo em fontes oficiais e documentações das linguagens.
+Neste trabalho, foram utilizadas ferramentas de Inteligência Artificial generativa (como Gemini e ChatGPT) para apoio na organização do repositório, estruturação inicial das comparações, utilização correta do Docker, revisão de escrita e elaboração preliminar de exemplos. Todas as afirmações técnicas e códigos foram revisados e verificados pelo grupo em fontes oficiais e documentações das linguagens.
