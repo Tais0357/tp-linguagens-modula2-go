@@ -86,6 +86,15 @@ docker compose run --rm ambiente
 
 _(Alternativa sem Docker Compose: `docker build -t tp-lp-modula2-go .` e `docker run --rm tp-lp-modula2-go bash scripts/run_experimento.sh`.)_
 
+#### Bloco 4 — tópicos 21 a 25
+
+```bash
+docker compose build ambiente
+docker compose run --rm -T ambiente bash scripts/run_modulo4.sh
+```
+
+O script ele vai informa as versões dos compiladores, compila e executa um exemplo por linguagem em cada tópico e encerra com código diferente de zero se algum comando falhar. No tópico 25, o script compila as unidades e gera os executáveis em um diretório temporário. Consulte a [saída registrada no Docker](docs/resultados-modulo4.txt).
+
 ### Execução Direta (Linux / WSL com `gm2` e `go` instalados)
 
 #### Modula-2
