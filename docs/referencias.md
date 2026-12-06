@@ -93,25 +93,25 @@
 * THE GO PROGRAMMING LANGUAGE. *The Go Programming Language Specification — Function literals*. Disponível em: https://go.dev/ref/spec#Function_literals.
 
 ## Tópico 21 - Abstração
-* GNU Compiler Collection. *The GNU Modula-2 Compiler*, gramática de registros, procedimentos e módulos. [EBNF](https://gcc.gnu.org/onlinedocs/gcc-14.2.0/gm2/EBNF.html)
-* The Go Authors. *The Go Programming Language Specification*. [Struct types](https://go.dev/ref/spec#Struct_types), [Method declarations](https://go.dev/ref/spec#Method_declarations) e [Exported identifiers](https://go.dev/ref/spec#Exported_identifiers).
+* GNU Compiler Collection. *The GNU Modula-2 Compiler*, versão 13.3.0, gramática de registros, procedimentos e módulos. [EBNF](https://gcc.gnu.org/onlinedocs/gcc-13.3.0/gm2/EBNF.html).
+* The Go Authors. *The Go Programming Language Specification*, edição distribuída com Go 1.22.2. Seções *Struct types*, *Method declarations* e *Exported identifiers*. [Especificação na tag go1.22.2](https://github.com/golang/go/blob/go1.22.2/doc/go_spec.html).
 
 ## Tópico 22 - TAD (Pilhas)
-* GNU Compiler Collection. *The GNU Modula-2 Compiler*. [Gramática de módulos, exportações e parâmetros](https://gcc.gnu.org/onlinedocs/gcc-14.2.0/gm2/EBNF.html).
-* The Go Authors. *The Go Programming Language Specification*. [Literais de função](https://go.dev/ref/spec#Function_literals) e [tipos de função](https://go.dev/ref/spec#Function_types).
+* GNU Compiler Collection. *The GNU Modula-2 Compiler*, versão 13.3.0. [Gramática de módulos, exportações e parâmetros](https://gcc.gnu.org/onlinedocs/gcc-13.3.0/gm2/EBNF.html).
+* The Go Authors. *The Go Programming Language Specification*, edição distribuída com Go 1.22.2. Seções *Function literals* e *Function types*. [Especificação na tag go1.22.2](https://github.com/golang/go/blob/go1.22.2/doc/go_spec.html).
 
 ## Tópico 23 - Encapsulamento
-* GNU Compiler Collection. *The GNU Modula-2 Compiler*. [Gramática de módulos e exportações](https://gcc.gnu.org/onlinedocs/gcc-14.2.0/gm2/EBNF.html).
-* The Go Authors. *The Go Programming Language Specification*. [Declarações e escopo](https://go.dev/ref/spec#Declarations_and_scope), [identificadores exportados](https://go.dev/ref/spec#Exported_identifiers) e [literais de função](https://go.dev/ref/spec#Function_literals).
+* GNU Compiler Collection. *The GNU Modula-2 Compiler*, versão 13.3.0. [Gramática de módulos e exportações](https://gcc.gnu.org/onlinedocs/gcc-13.3.0/gm2/EBNF.html).
+* The Go Authors. *The Go Programming Language Specification*, edição distribuída com Go 1.22.2. Seções *Declarations and scope*, *Exported identifiers* e *Function literals*. [Especificação na tag go1.22.2](https://github.com/golang/go/blob/go1.22.2/doc/go_spec.html).
 
 ## Tópicos 24 - Modularização
-* GNU Compiler Collection. *The GNU Modula-2 Compiler*. [Gramática de módulos e importações](https://gcc.gnu.org/onlinedocs/gcc-14.2.0/gm2/EBNF.html) e [MathLib0](https://gcc.gnu.org/onlinedocs/gcc-14.2.0/gm2/gm2-libs_002fMathLib0.html).
-* The Go Authors. *The Go Programming Language Specification*. [Import declarations](https://go.dev/ref/spec#Import_declarations) e [Packages](https://go.dev/ref/spec#Packages).
-* The Go Authors. [Go Modules Reference](https://go.dev/ref/mod) e [documentação de math.Sqrt](https://pkg.go.dev/math#Sqrt).
+* GNU Compiler Collection. *The GNU Modula-2 Compiler*, versão 13.3.0. [Gramática de módulos e importações](https://gcc.gnu.org/onlinedocs/gcc-13.3.0/gm2/EBNF.html) e [MathLib0](https://gcc.gnu.org/onlinedocs/gcc-13.3.0/gm2/gm2-libs_002fMathLib0.html).
+* The Go Authors. *The Go Programming Language Specification*, edição distribuída com Go 1.22.2. Seções *Import declarations* e *Packages*. [Especificação na tag go1.22.2](https://github.com/golang/go/blob/go1.22.2/doc/go_spec.html).
+* The Go Authors. [Go Modules Reference](https://go.dev/ref/mod) e [documentação de math.Sqrt no Go 1.22.2](https://pkg.go.dev/math@go1.22.2#Sqrt).
 
 ## Tópicos 25 - Compilação Separada
-* GNU Compiler Collection. *The GNU Modula-2 Compiler*. [Linking](https://gcc.gnu.org/onlinedocs/gcc-13.3.0/gm2/Linking.html).
-* The Go Authors. [Command compile](https://go.dev/cmd/compile/) e [go build](https://pkg.go.dev/cmd/go#hdr-Compile_packages_and_dependencies).
+* GNU Compiler Collection. *The GNU Modula-2 Compiler*, versão 13.3.0. [Linking](https://gcc.gnu.org/onlinedocs/gcc-13.3.0/gm2/Linking.html).
+* The Go Authors. Documentação do Go 1.22.2. [Command compile](https://pkg.go.dev/cmd/compile@go1.22.2) e [go build](https://pkg.go.dev/cmd/go@go1.22.2#hdr-Compile_packages_and_dependencies).
 
 ## Experimento 1 — Custo de Abstração, Escape Analysis e Gerenciamento de Memória
 * GNU PROJECT. *GNU Modula-2 (GM2) — Compiler Options and Base Libraries (`Storage`)*. Disponível em: https://gcc.gnu.org/onlinedocs/gm2/.

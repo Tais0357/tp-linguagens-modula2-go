@@ -1,0 +1,51 @@
+Bloco 4 — tópicos 21 a 25
+gm2 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+go version go1.22.2 linux/amd64
+
+--- 21 | Modula-2 | modula2/subprogramas/Abstracao.mod ---
+Area: 15
+Perimetro: 16
+
+--- 21 | Go | go/subprogramas/abstracao.go ---
+Area: 15
+Perimetro: 16
+
+--- 22 | Modula-2 | modula2/tipos/TADPilha.mod ---
+Pilha cheia
+Removido: 20
+Removido: 10
+Pilha vazia
+
+--- 22 | Go | go/tipos/tad_pilha.go ---
+Pilha cheia
+Removido: 20
+Removido: 10
+Pilha vazia
+
+--- 23 | Modula-2 | modula2/escopo/Encapsulamento.mod ---
+Saldo inicial: 100
+Saque de 30 aceito
+Saque de 80 recusado
+Saque de -10 recusado
+Saldo final: 70
+
+--- 23 | Go | go/escopo/encapsulamento.go ---
+Saldo inicial: 100
+Saque de 30 aceito
+Saque de 80 recusado
+Saque de -10 recusado
+Saldo final: 70
+
+--- 24 | Modula-2 | modula2/escopo/Modularizacao.mod ---
+Raiz de 25: 5
+Raiz de 81: 9
+
+--- 24 | Go | go/escopo/modularizacao.go ---
+Raiz de 25: 5
+Raiz de 81: 9
+
+--- 25 | Modula-2 | compilação separada ---
+Dobro de 21: 42
+
+--- 25 | Go | compilação separada ---
+Dobro de 21: 42

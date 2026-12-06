@@ -42,6 +42,7 @@ tp-linguagens-modula2-go/
 ├── docker-compose.yml     # Serviços para terminal, experimento e exemplos
 ├── scripts/               # Scripts automatizados de execução no container
 │   ├── run_experimento.sh # Executa e mede o Experimento 1
+│   ├── run_modulo4.sh     # Compila e executa os dez exemplos do Bloco 4
 │   ├── run_modulo5.sh     # Valida os exemplos e restrições do módulo 5
 │   └── run_exemplos.sh    # Compila e executa os exemplos de Go e Modula-2
 ├── docs/
